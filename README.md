@@ -4,7 +4,7 @@ Repository pembelajaran bertahap untuk menjadi **AI Geospatial Engineer** bersam
 
 ## Table of Contents
 
-1. [Dokumentasi Belajar Geodatasets & Geometry di GeoPandas](./dokumentasi_belajar_geodatasets_geometry.md)
+1. [Dokumentasi Belajar Geodatasets & Geometry di GeoPandas](https://github.com/sirrauf/Belajar-AI-Geospatial-Pemula/blob/main/dokumentasi_belajar_geometry.MD)
    - Memahami cara memuat dataset bawaan menggunakan `geodatasets`
    - Mengenal dan memanipulasi objek `geometry` (`Point`, `LineString`, `Polygon`) di `geopandas`
 2. *(Coming Soon)* Pengolahan Data Vektor & Sistem Koordinat (CRS)
