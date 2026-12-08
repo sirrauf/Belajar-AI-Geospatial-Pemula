@@ -15,7 +15,7 @@ Repository pembelajaran bertahap untuk menjadi **AI Geospatial Engineer** bersam
 
 ## Struktur File
 - `README.md` — Panduan utama dan daftar isi pembelajaran
-- `dokumentasi_belajar_geodatasets_geometry.md` — Materi dan penjelasan kode dasar `geodatasets` dan `geometry`
+- `dokumentasi_belajar_geometry.md` — Materi dan penjelasan kode dasar `geodatasets` dan `geometry`
 
 ## Kontribusi & Request Materi
 - Berikan **Star (⭐)** pada repository ini jika bermanfaat.
